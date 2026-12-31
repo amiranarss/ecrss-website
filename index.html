@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECRSS</title>
+<link rel="icon" type="image/png" href="icon.png">
+<meta name="description" content="الشركة المصرية لخدمات تقنيات الاستشعار من البعد وعلوم الفضاء (ECRSS): خدمات الاستشعار من البعد ونظم المعلومات الجغرافية، والدراسات الاستشارية، والتدريب، وتطبيقات تفاعلية لتحليل المرئيات الفضائية.">
+<!-- نسخة اختبار: يُحذف السطر التالي عند الإطلاق لتظهر الصفحة في محركات البحث -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="vendor/fonts.css">
+<style>
+:root{color-scheme:dark;--bg:#04080a;--ink:#f3f7f7;--soft:#b9c8ca;--line:#2b3b3f;--lake:#6fd6e0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 'IBM Plex Sans Arabic',Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;font-weight:700;line-height:1.4;margin:0;text-wrap:balance}
+p{margin:0}a{color:var(--lake)}
+.pad{padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 26px;border-radius:6px;border:1px solid var(--ink);background:var(--ink);color:#04080a;font:600 17px 'IBM Plex Sans Arabic',Tahoma,sans-serif;text-decoration:none;cursor:pointer}
+.btn.b{background:transparent;color:var(--ink);border-color:#7d9296}
+.btn:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--lake);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="compare.css?v=20261231">
+</head>
+<body>
+<style>
+#stage{position:relative;overflow:hidden;background:#010304}
+#stage.flat{background:#010304 url(earth-day.jpg) 58% 40%/auto 210%}.flat #globe{display:none}
+#globe{position:absolute;inset:0;width:100%;height:100%}
+#stage::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(2,6,8,.88),rgba(2,6,8,.1) 55%,rgba(2,6,8,.5)),linear-gradient(to left,rgba(2,6,8,.6),rgba(2,6,8,0) 55%);pointer-events:none}
+.say{position:absolute;z-index:2;inset:auto 0 0;padding-bottom:clamp(36px,8vh,84px);display:grid;gap:18px;justify-items:start}
+.say h1{font-size:clamp(33px,5vw,60px);max-width:15ch}
+.say p{max-width:520px;color:#dbe6e7;font-size:18px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.photo{position:relative;background-size:cover;background-position:center}
+.photo::before{content:"";position:absolute;inset:0;background:linear-gradient(to left,rgba(2,6,8,.93),rgba(2,6,8,.72) 55%,rgba(2,6,8,.28))}
+.photo>*{position:relative}
+#ab,#vis{background-image:url(about.webp)}
+.wrap{max-width:1360px;margin:auto}
+#ab .lead{font-size:clamp(20px,2vw,25px);line-height:1.8;max-width:760px;margin-bottom:clamp(44px,6vw,84px)}
+#vis h2{font-size:clamp(20px,1.8vw,24px);color:var(--lake);margin-bottom:10px}
+#vis .big{font:700 clamp(24px,2.9vw,39px)/1.65 Alexandria,Tahoma,sans-serif;max-width:27ch;text-wrap:balance}
+#vis .mid{font-size:clamp(19px,1.7vw,23px);line-height:1.85;max-width:660px}
+.vm{display:grid;gap:clamp(40px,5vw,72px)}
+#vis small,#srv small{display:block;font-size:14px;color:var(--soft)}
+#vis small{margin-top:36px}
+.h{font-size:clamp(28px,3.6vw,46px);margin-bottom:28px}
+.v4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:32px 44px}
+.v4 h3{font-size:23px;margin-bottom:6px}.v4 p{color:var(--soft)}
+#srv>.pad{padding-bottom:4px}
+.six{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.six ul{margin:8px 0 0;padding-inline-start:20px;color:#dbe6e7;font-size:17px;line-height:1.8}
+.six article{position:relative;min-height:clamp(400px,38vw,580px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.six img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s ease}
+.six article:hover img{transform:scale(1.07)}
+.six article::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(2,6,8,.95) 8%,rgba(2,6,8,.8) 42%,rgba(2,6,8,0) 78%)}
+.six div{padding:26px clamp(16px,2.4vw,36px)}
+.six h3{font-size:clamp(22px,2.1vw,31px);margin-bottom:4px}.six p{color:#dbe6e7;font-size:16px}
+@media(max-width:600px){.six{grid-template-columns:1fr}.six article{min-height:390px}}
+#srv small{padding-block:14px}
+#gov{background-image:url(s4.webp)}#gov::before{background:rgba(2,6,8,.86)}#gov dl div{border-color:#4a5d61}#gov dd{color:#e4eced}
+dl{margin:0}dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:4px 28px;padding-block:18px;border-top:1px solid var(--line);align-items:baseline}
+dt{font:700 clamp(20px,2vw,27px)/1.5 Alexandria,Tahoma,sans-serif}dd{margin:0;font-size:18px;color:var(--soft)}
+@media(max-width:600px){dl div{grid-template-columns:minmax(0,1fr)}}
+
+#lab{padding-block:clamp(48px,7vw,96px) 40px;scroll-margin-top:0}
+.top{max-width:1360px;margin:0 auto 28px;display:grid;gap:10px}
+.top h1{font-size:clamp(28px,3.6vw,46px)}
+.top p{max-width:680px;color:var(--soft)}
+.work{max-width:1360px;margin:auto;display:grid;gap:22px;grid-template-columns:minmax(0,1fr) 330px;align-items:start}
+#view{position:relative;aspect-ratio:1080/740;background:#0d1a1e;overflow:hidden;border-radius:8px;cursor:crosshair;touch-action:pan-y;direction:ltr}
+#view canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#split{position:absolute;top:0;bottom:0;width:44px;margin-left:-22px;left:0;cursor:ew-resize;touch-action:none;background:none;border:0;padding:0}
+#split::before{content:"";position:absolute;inset:0 21px;background:#fff}
+#split::after{content:"";position:absolute;left:4px;top:50%;width:36px;height:36px;margin-top:-18px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' fill='none' stroke='%2304080a' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 12l-6 6 6 6M22 12l6 6-6 6'/%3E%3C/svg%3E")}
+#hint{min-height:58px;padding-top:12px;font-weight:600;font-size:18px}
+.cls{display:grid;gap:8px}
+.cls button{position:relative;display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;min-height:58px;padding:8px 14px 14px;border-radius:8px;border:1px solid var(--line);background:#0b1417;color:var(--ink);font:600 17px 'IBM Plex Sans Arabic',Tahoma,sans-serif;text-align:start;cursor:pointer;overflow:hidden}
+.cls button[aria-pressed=true]{border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c);background:#132227}
+.cls i{width:22px;height:22px;border-radius:50%;background:var(--c)}
+.cls span{font-weight:400;font-size:15px;color:var(--soft)}
+.cls u{position:absolute;inset:auto 0 0;height:5px;width:0;background:var(--c);transition:width .35s}
+.num{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-block:18px}
+.num b{display:block;font:700 30px/1.3 Alexandria,Tahoma,sans-serif}
+.num span{font-size:14px;line-height:1.5;display:block;color:var(--soft)}
+.side .row .btn{flex:1 1 130px;padding-inline:12px;font-size:16px}
+.note{max-width:1360px;margin:22px auto 0;font-size:15px;color:var(--soft)}
+@media(max-width:980px){.work{grid-template-columns:minmax(0,1fr)}.cls{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.cls button{grid-template-columns:18px 1fr;gap:2px 8px;font-size:16px}.cls span{grid-column:2}}
+
+#next{padding-top:clamp(40px,6vw,80px)}
+#next h2{font-size:clamp(26px,3vw,38px);margin-bottom:24px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))}
+.duo article{position:relative;min-height:clamp(340px,40vw,560px);display:flex;align-items:flex-end;background-size:cover;background-position:center}
+.duo article::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(2,6,8,.92),rgba(2,6,8,0) 72%)}
+.duo div{position:relative;padding:28px max(5vw,16px);display:grid;gap:6px}
+.duo h3{font-size:26px}.duo p{max-width:440px;color:#dbe6e7}.duo small{font-size:14px;color:var(--soft)}
+footer{padding-block:clamp(48px,6vw,84px);display:flex;flex-wrap:wrap;gap:24px 60px;justify-content:space-between;align-items:start}
+footer h2{font-size:clamp(26px,3vw,38px)}
+footer div{display:grid;gap:10px;max-width:640px}
+.ct{flex:1 1 380px;max-width:620px}.ct div{display:grid;max-width:none;padding-block:12px;grid-template-columns:150px minmax(0,1fr)}.ct dt{font-size:17px}.ct dd{text-align:right;color:var(--ink);font-size:17px}footer .en{direction:ltr;text-align:right;color:var(--soft);font-size:15px}.cr{padding-block:18px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+
+main[hidden]{display:none}
+header{position:fixed;z-index:20;inset:0 0 auto;padding-block:10px;display:flex;gap:6px 28px;justify-content:space-between;align-items:center;transition:background .3s;background:linear-gradient(rgba(2,6,8,.8),rgba(2,6,8,0))}
+header.on{background:rgba(4,9,11,.96)}
+header a{color:var(--ink);text-decoration:none}
+.logo{display:flex;align-items:center;gap:16px}.logo strong{font:700 25px/1.4 Alexandria,Tahoma,sans-serif;letter-spacing:.04em}.logo span{font-size:14px;line-height:1.5;max-width:270px}
+header nav{display:flex;gap:4px;font-size:16px}header nav a{padding:10px 12px;font-weight:600;white-space:nowrap;border-bottom:3px solid transparent}header nav a[aria-current]{border-color:var(--lake)}
+@media(max-width:900px){.logo span{display:none}}
+@media(max-width:600px){header{flex-direction:column;align-items:stretch;gap:0;padding-block:6px 0}header nav{justify-content:space-between;gap:0;font-size:14.5px}header nav a{padding:9px 3px}.logo strong{font-size:21px}}
+h1:focus,h2:focus{outline:none}
+.ph{position:relative;min-height:min(66vh,620px);display:flex;align-items:flex-end;background-size:cover;background-position:center;padding-block:150px clamp(40px,6vw,80px)}
+.ph::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(4,8,10,1),rgba(4,8,10,.45) 60%,rgba(4,8,10,.5)),linear-gradient(to left,rgba(2,6,8,.6),rgba(2,6,8,0) 65%)}
+.ph .wrap{position:relative;width:100%}.ph h1,#ab h1{font-size:clamp(38px,5.4vw,68px);margin-bottom:12px}.ph p{font-size:clamp(18px,1.6vw,22px);max-width:640px}
+.sec{padding-top:clamp(48px,6vw,88px)}ol.v4{list-style:none;margin:0;padding:0}
+#lab{padding-top:150px}
+.intro{display:grid;gap:18px;justify-items:start}.intro p{font:500 clamp(20px,1.9vw,27px)/1.7 Alexandria,Tahoma,sans-serif;max-width:42em}#flds .h{margin:14px 0 18px}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.four a{position:relative;min-height:clamp(260px,30vw,460px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;color:var(--ink);text-decoration:none;padding:22px clamp(16px,1.8vw,28px)}
+.four img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s ease}.four a:hover img{transform:scale(1.06)}
+.four a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(2,6,8,.94),rgba(2,6,8,.35) 55%,rgba(2,6,8,0))}
+.four b{font:700 clamp(18px,1.6vw,23px)/1.5 Alexandria,Tahoma,sans-serif}
+@media(max-width:900px){.four{grid-template-columns:1fr 1fr}}
+.teach{padding-block:clamp(56px,7vw,110px)}.teach .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.teach img{display:block;width:100%;border-radius:8px}.teach .wrap>div{display:grid;gap:16px;justify-items:start}.teach h2{font-size:clamp(26px,3vw,42px)}.teach p{color:var(--soft)}
+@media(max-width:800px){.teach .wrap{grid-template-columns:minmax(0,1fr)}}
+.con{padding-bottom:clamp(56px,7vw,100px)}.con .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);align-items:start}
+@media(max-width:860px){.con .wrap{grid-template-columns:minmax(0,1fr)}}
+#ask{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px;background:#0b1417;border-radius:8px;padding:clamp(18px,2.6vw,34px)}#ask h2,#ask p,#ask .w{grid-column:1/-1}#ask h2{font-size:26px}#ask p{color:var(--soft);font-size:16px}
+#ask label{display:grid;gap:6px;font-weight:600;font-size:16px;align-content:start}#ask input,#ask select,#ask textarea{width:100%;min-height:48px;padding:9px 12px;border:1px solid #6d8288;border-radius:6px;background:#04080a;color:var(--ink);font:16px/1.7 'IBM Plex Sans Arabic',Tahoma,sans-serif}#ask textarea{resize:vertical}#ask .row{align-items:center}#ask pre{margin:0;padding:14px;border-radius:6px;background:#04080a;white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.8 'IBM Plex Sans Arabic',Tahoma,sans-serif;user-select:all}
+@media(max-width:520px){#ask{grid-template-columns:minmax(0,1fr)}}
+.six.quad{grid-template-columns:repeat(4,minmax(0,1fr))}.six.quad article{min-height:clamp(420px,38vw,560px)}.six.quad h3{font-size:clamp(20px,1.7vw,25px)}@media(max-width:1000px){.six.quad{grid-template-columns:1fr 1fr}}@media(max-width:600px){.six.quad{grid-template-columns:minmax(0,1fr)}.six.quad article{min-height:320px}}.thead p{max-width:720px;color:var(--soft);font-size:19px;margin:-14px 0 28px}
+.six.tri{grid-template-columns:repeat(3,minmax(0,1fr))}.six.tri article{min-height:clamp(380px,36vw,540px)}
+.tcta{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;padding-top:24px}.tcta p{color:var(--soft)}
+@media(max-width:860px){.six.tri{grid-template-columns:minmax(0,1fr)}.six.tri article{min-height:360px}}
+.hometr{background-image:url(h-services.webp)}.hometr .wrap{display:grid;gap:16px;justify-items:start}.hometr h2{font-size:clamp(30px,4vw,54px)}.hometr p{max-width:600px;font-size:19px}
+footer{padding-block:28px;border-top:1px solid var(--line);align-items:center;font-size:15px;color:var(--soft)}footer p{max-width:620px}
+</style>
+<link rel="stylesheet" href="slides.css?v=20261231">
+<header class="pad"><a class="logo" href="#home"><img src="logo.png" width="56" height="56" alt="شعار الشركة"><strong>ECRSS</strong><span>الشركة المصرية لخدمات تقنيات الاستشعار من البعد وعلوم الفضاء<small>إحدى شركات الهيئة القومية للاستشعار من البعد وعلوم الفضاء، وزارة التعليم العالي والبحث العلمي</small></span></a><nav aria-label="صفحات الموقع"><a href="#home">الرئيسية</a><a href="#about">عن الشركة</a><a href="#services">الخدمات</a><a href="#apps">التطبيقات</a><a href="#contact">تواصل معنا</a></nav></header>
+
+<main id="p-home">
+<div class="deck" data-deck="home" data-label="أقسام الصفحة الرئيسية"><div class="track">
+<section id="stage" class="slide" data-tab="الرئيسية">
+<canvas id="globe" role="img" aria-label="الكرة الأرضية تدور في الفضاء"></canvas>
+<div class="say pad">
+<h1>صناعة المعلومات ودعم اتخاذ القرار</h1>
+<p>نحو اقتصاد مبني على المعرفة.. استخدام تكنولوجيا الفضاء والاستشعار من البعد لخدمة التنمية المستدامة</p>
+</div>
+</section>
+<section class="slide teach pad" data-tab="الاستشعار من البعد"><div class="wrap">
+<div class="split"><img loading="lazy" src="rs-rgb.webp" alt="أراضٍ زراعية دائرية شرق الدلتا بالألوان الطبيعية"><img loading="lazy" class="top" src="rs-nir.webp" alt="المشهد نفسه بالأشعة تحت الحمراء، ويظهر فيه النبات الكثيف باللون الأحمر"><span class="r">الألوان الطبيعية</span><span class="l">الأشعة تحت الحمراء</span><i class="ln"></i></div>
+<div><h2>الاستشعار من البعد</h2><p>جمع معلومات عن سطح الأرض دون ملامسته، بقياس الأشعة المنعكسة أو المنبعثة منه بأجهزة استشعار على الأقمار الصناعية والطائرات. ولكل من النبات والماء والصخور بصمة طيفية تميزه.</p>
+<ul class="lg"><li><i style="--c:#f0101e"></i>النبات الكثيف في الأشعة تحت الحمراء</li></ul>
+<small>أراضٍ زراعية شرق الدلتا. بيانات Copernicus Sentinel معدّلة، سنتينل-2، 13 ديسمبر 2026.</small></div>
+</div></section>
+<section class="slide teach pad" data-tab="نظم المعلومات الجغرافية"><div class="wrap">
+<div class="maps"><img loading="lazy" src="gis-base.webp" alt="مرئية فضائية لمنطقة زراعية قرب وادي النطرون"><img loading="lazy" id="ly-farm" src="gis-farm.svg" alt="طبقة الأراضي الزراعية"><img loading="lazy" id="ly-roads" src="gis-roads.svg" alt="طبقة الطرق"><img loading="lazy" id="ly-buildings" src="gis-buildings.svg" alt="طبقة المباني"></div>
+<div><h2>نظم المعلومات الجغرافية</h2><p>ربط البيانات بمواقعها على الخريطة في طبقات، مثل الطرق والمباني والأراضي الزراعية، ثم تحليل العلاقات بينها لدعم التخطيط واتخاذ القرار.</p>
+<div class="lys" role="group" aria-label="إظهار طبقات الخريطة وإخفاؤها"><button type="button" aria-pressed="true" data-ly="roads" style="--c:#ffd84a">الطرق</button><button type="button" aria-pressed="true" data-ly="buildings" style="--c:#ff5a4d">المباني</button><button type="button" aria-pressed="true" data-ly="farm" style="--c:#3fce6e">الأراضي الزراعية</button></div>
+<small>اضغط على اسم الطبقة لإظهارها أو إخفائها. مرئية جيلين-1، 2022. الطرق © المساهمون في OpenStreetMap، والمباني من Microsoft وGoogle عبر Overture Maps (ODbL)، والأراضي الزراعية من تفسير المرئية. الطبقات توضيحية.</small></div>
+</div></section>
+<section class="slide teach pad" data-tab="الذكاء الاصطناعي"><div class="wrap">
+<div class="split"><img loading="lazy" src="capital-rgb.webp" alt="مرئية فضائية للعاصمة الإدارية الجديدة"><img loading="lazy" class="top" src="capital-cls.webp" alt="المشهد نفسه مصنفًا إلى عمران وصحراء ومساحات خضراء"><span class="r">المرئية الفضائية</span><span class="l">التصنيف الآلي</span><i class="ln"></i></div>
+<div><h2>الذكاء الاصطناعي</h2><p>تدريب الحاسب على تمييز ما يظهر في المرئيات الفضائية وتصنيفه آليًا على مساحات واسعة.</p>
+<ul class="lg"><li><i style="--c:#de423a"></i>عمران</li><li><i style="--c:#f0ce6e"></i>صحراء</li><li><i style="--c:#3aa655"></i>مساحات خضراء</li></ul>
+<small>العاصمة الإدارية الجديدة، صنفتها شبكة عصبية آليًا. بيانات Copernicus Sentinel معدّلة، سنتينل-2، 13 ديسمبر 2026. عينات التدريب من ESA WorldCover 2021 (CC BY 4.0) من مناطق خارج المشهد.</small></div>
+</div></section>
+<section class="slide teach pad" data-tab="صناعة البرمجيات"><div class="wrap">
+<a href="#shore" class="pic" aria-label="فتح تطبيق مراقبة السواحل"><img loading="lazy" src="sw-shore.webp" alt="تطبيق مراقبة السواحل على شاشة حاسب وهاتف"></a>
+<div><h2>صناعة البرمجيات</h2><p>تصميم وتطوير تطبيقات ونظم معلومات تحوّل البيانات المكانية والمرئيات الفضائية إلى أدوات سهلة الاستخدام تدعم اتخاذ القرار.</p><a class="btn" href="#shore">فتح تطبيق مراقبة السواحل</a></div>
+</div></section>
+<section class="slide hometr photo pad" data-tab="التدريب"><div class="wrap"><h2>التدريب</h2><p>برامج تدريبية في الاستشعار من البعد والذكاء الاصطناعي ونظم المعلومات الجغرافية، لطلبة الجامعات والدراسات العليا.</p><div class="row"><a class="btn" href="#programs">دليل البرامج التدريبية</a><a class="btn b" href="#training">مسارات التدريب</a></div></div></section>
+<!-- لإضافة عمل: سطر li في المجموعة المناسبة -->
+<section class="slide works pad" data-tab="سابقة الأعمال"><div class="wrap"><h2>سابقة الأعمال</h2><div class="wks"><div><h3>مشروعات</h3><ul><li>مشروع الجونة</li><li>حصر وتصنيف المحاصيل الصيفية</li><li>تقارير مساحية</li></ul></div><div><h3>تدريب</h3><ul><li>مشروع تدريب كلية الآداب، جامعة القاهرة</li><li>الدورة التدريبية الأفريقية</li></ul></div><div><h3>مؤتمرات</h3><ul><li>المؤتمر الأفريقي الثاني للزراعة</li></ul></div></div></div></section>
+</div></div>
+</main>
+
+<main id="p-about" hidden>
+<div class="deck" data-deck="about" data-label="أقسام صفحة عن الشركة"><div class="track">
+<section id="ab" class="slide photo pad" data-tab="نبذة عن الشركة">
+<div class="wrap">
+<h1 tabindex="-1">نبذة عن الشركة</h1>
+<p class="lead">الشركة المصرية لخدمات تقنيات الاستشعار من البعد وعلوم الفضاء (ECRSS) شركة مساهمة مصرية، رُخّص بإنشائها بقرار رئيس مجلس الوزراء رقم 1427 لسنة 2022. وهي الذراع التنفيذي والاستثماري المملوك بنسبة 100% للهيئة القومية للاستشعار من البعد وعلوم الفضاء (NARSS)، وتهدف إلى تعظيم المردود الاقتصادي لمخرجات البحث العلمي، وتحويل الخبرات البحثية والمعملية إلى حلول تطبيقية واستشارية تخدم مشروعات الدولة القومية والقطاع الخاص.</p>
+</div>
+</section>
+<section id="vis" class="slide photo pad" data-tab="الرؤية والرسالة">
+<div class="wrap">
+<div class="vm">
+<div><h2>الرؤية</h2><p class="big">الريادة الإقليمية في صناعة المعلومات وتقديم الحلول الذكية وتطبيقات الاستشعار من البعد ونظم المعلومات الجغرافية وتكنولوجيا الفضاء، لدعم خطط التنمية المستدامة ورؤية مصر 2030</p></div>
+<div><h2>الرسالة</h2><p class="mid">تسخير أحدث تقنيات الفضاء والاستشعار من البعد وتحليل البيانات المكانية، بالاستناد إلى الكوادر العلمية والخبرات المتراكمة للهيئة القومية للاستشعار من البعد وعلوم الفضاء (NARSS)، لتقديم خدمات استشارية وتكنولوجية وتدريبية عالية الدقة تدعم الاقتصاد المبني على المعرفة.</p></div>
+</div>
+<small>الصورة: بحيرات توشكى، بيانات Copernicus Sentinel معدّلة، سنتينل-2، 18 ديسمبر 2026</small>
+</div>
+</section>
+<section id="vals" class="slide pad" data-tab="مقومات الشركة"><div class="wrap">
+<h2 class="h">مقومات الشركة</h2>
+<div class="v4">
+<div><h3>العمق العلمي والتقني</h3><p>الاستناد المباشر إلى الخبرات العلمية والمعامل المتقدمة للهيئة القومية للاستشعار من البعد وعلوم الفضاء.</p></div>
+<div><h3>الموثوقية المؤسسية</h3><p>شركة مملوكة بالكامل للهيئة، تلتزم بقواعد الحوكمة والجودة.</p></div>
+<div><h3>فريق متعدد التخصصات</h3><p>أساتذة وباحثون وخبراء في علوم الفضاء والجيوماتكس والزراعة والجيولوجيا والبرمجيات.</p></div>
+<div><h3>الدقة وسرية البيانات</h3><p>بيان مصدر البيانات ودرجة الدقة مع كل نتيجة، والحفاظ على سرية بيانات العملاء.</p></div>
+</div>
+</div></section>
+<section id="gov" class="slide photo pad" data-tab="الحوكمة والسند القانوني"><div class="wrap">
+<h2 class="h">الحوكمة والسند القانوني</h2>
+<dl>
+<div><dt>الملكية</dt><dd>مملوكة بنسبة 100% للهيئة القومية للاستشعار من البعد وعلوم الفضاء (NARSS)، وزارة التعليم العالي والبحث العلمي.</dd></div>
+<div><dt>الترخيص بالإنشاء</dt><dd>قرار رئيس مجلس الوزراء رقم 1427 لسنة 2022، المنشور في الجريدة الرسمية، العدد 20 في 19 مايو 2022.</dd></div>
+<div><dt>الإطار القانوني</dt><dd>قانون الشركات رقم 159 لسنة 1981، وقانون الاستثمار رقم 72 لسنة 2017.</dd></div>
+<div><dt>رئيس مجلس الإدارة والعضو المنتدب</dt><dd>أ.د. أشرف خالد حلمي</dd></div>
+</dl>
+</div></section>
+</div></div>
+</main>
+
+<main id="p-services" hidden>
+<div class="deck" data-deck="services" data-label="أقسام صفحة الخدمات"><div class="track">
+<section id="srv" class="slide full" data-tab="الخدمات الرئيسية">
+<div class="pad"><div class="wrap thead"><h1 tabindex="-1">الخدمات</h1><p>خدمات متكاملة في الاستشعار من البعد ونظم المعلومات الجغرافية، والدراسات الاستشارية، وصناعة المعلومات، والتدريب.</p></div></div>
+<div class="six quad">
+<article><img src="sv-rs-gis.webp" alt="" loading="lazy"><div><h3>الاستشعار من البعد ونظم المعلومات الجغرافية</h3><ul><li>معالجة وتحليل المرئيات الفضائية المأخوذة من المستشعرات والأقمار الصناعية المختلفة</li><li>إعداد الخرائط الرقمية المتخصصة والتقارير الفنية والنماذج المكانية</li><li>إدارة وتسويق التكنولوجيات العالمية والمحلية الخاصة بعلوم الاستشعار من البعد</li></ul></div></article>
+<article><img src="sv-projects.webp" alt="" loading="lazy"><div><h3>الدراسات الاستشارية والمشروعات القومية</h3><ul><li>الزراعة والموارد المائية</li><li>البيئة والجيولوجيا والتعدين وعلوم البحار</li><li>المساحة والجيوماتكس والتخطيط العمراني</li></ul></div></article>
+<article><img src="sv-information.webp" alt="" loading="lazy"><div><h3>صناعة المعلومات والحلول الرقمية</h3><ul><li>تصميم وتطوير البرمجيات والتطبيقات وقواعد البيانات ونظم المعلومات الإلكترونية</li><li>إنشاء وتشغيل مراكز البيانات وإنتاج المحتوى الرقمي</li><li>شبكات نقل وتداول البيانات، وفقًا للتراخيص اللازمة</li></ul></div></article>
+<article><img src="sv-training.webp" alt="" loading="lazy"><div><h3>التدريب وبناء القدرات ونقل التكنولوجيا</h3><ul><li>إنشاء وإدارة مراكز التدريب المتخصصة لإعداد الكوادر الفنية والباحثين</li><li>تدريب الطلبة على الاستشعار من البعد والذكاء الاصطناعي ونظم المعلومات الجغرافية</li><li>دعم حاضنات الأعمال التكنولوجية وريادة الأعمال</li><li>تنظيم المؤتمرات وورش العمل المتخصصة</li></ul></div></article>
+</div>
+</section>
+<section id="std" class="slide full" data-tab="مجالات الدراسات الاستشارية"><div class="pad"><div class="wrap thead"><h2 class="h">مجالات الدراسات الاستشارية</h2><p>دراسات متخصصة تخدم المشروعات القومية ومشروعات القطاع الخاص، بالاعتماد على المرئيات الفضائية والبيانات المكانية.</p></div></div>
+<div class="six quad"><article><img src="f-agri.webp" alt="" loading="lazy"><div><h3>الزراعة والموارد المائية</h3><ul><li>حصر وتصنيف المحاصيل الاستراتيجية</li><li>تقييم التربة واستصلاح الأراضي</li><li>إدارة الموارد المائية والري</li></ul></div></article><article><img src="desert.webp" alt="" loading="lazy"><div><h3>الجيولوجيا والتعدين</h3><ul><li>استكشاف الثروات المعدنية</li><li>دراسات المساحة والجيوماتكس</li></ul></div></article><article><img src="sea.webp" alt="" loading="lazy"><div><h3>علوم البحار والبيئة</h3><ul><li>علوم البحار والاستزراع السمكي</li><li>دراسات حماية البيئة البحرية</li><li>دراسات الحد من التغيرات المناخية</li></ul></div></article><article><img src="city.webp" alt="" loading="lazy"><div><h3>التخطيط العمراني</h3><ul><li>تخطيط وتنمية المناطق العمرانية</li><li>تخطيط المجتمعات الجديدة</li></ul></div></article></div></section>
+<section id="trn" class="slide full" data-tab="التدريب">
+<div class="pad"><div class="wrap thead"><h2 class="h" tabindex="-1">التدريب</h2><p>برامج تدريبية لطلبة الجامعات والدراسات العليا في ثلاثة مسارات متكاملة، تجمع بين الأساس العلمي والتطبيق العملي على مرئيات فضائية.</p></div></div>
+<div class="six tri"><article><img src="s1.webp" alt="" loading="lazy"><div><h3>الاستشعار من البعد</h3><ul><li>مبادئ الاستشعار من البعد والخصائص الطيفية</li><li>مصادر المرئيات الفضائية المفتوحة</li><li>معالجة المرئيات وتصنيفها</li></ul></div></article><article><img src="t-ai.webp" alt="" loading="lazy"><div><h3>الذكاء الاصطناعي</h3><ul><li>أساسيات تعلم الآلة والتعلم العميق</li><li>تصنيف المرئيات ورصد التغيرات</li><li>إعداد بيانات التدريب وتقييم الدقة</li></ul></div></article><article><img src="s4.webp" alt="" loading="lazy"><div><h3>نظم المعلومات الجغرافية</h3><ul><li>بناء قواعد البيانات المكانية</li><li>التحليل المكاني</li><li>إعداد الخرائط وإخراجها</li></ul></div></article></div>
+<div class="pad"><div class="wrap tcta"><p>تُعلن مواعيد البرامج وشروط الالتحاق عند فتح باب التسجيل.</p><div class="row"><a class="btn" href="#programs">دليل البرامج التدريبية</a><a class="btn b" href="#contact" data-srv="التدريب">الاستفسار عن التدريب</a></div></div></div>
+</section>
+<section id="who" class="slide pad" data-tab="القطاعات المستفيدة"><div class="wrap">
+<h2 class="h">القطاعات المستفيدة</h2>
+<dl>
+<div><dt>التعدين والطاقة</dt><dd>تحديد المناطق ذات الأولوية للدراسات الحقلية.</dd></div>
+<div><dt>الزراعة والري</dt><dd>متابعة حالة الأراضي والغطاء النباتي خلال الموسم الزراعي.</dd></div>
+<div><dt>التخطيط العمراني</dt><dd>رصد الامتداد العمراني وتغيراته عبر الزمن.</dd></div>
+<div><dt>المكاتب الاستشارية</dt><dd>توفير البيانات المكانية اللازمة لدراسة المواقع قبل التصميم.</dd></div>
+<div><dt>الجهات التعليمية</dt><dd>تدريب الطلبة على الاستشعار من البعد والذكاء الاصطناعي ونظم المعلومات الجغرافية.</dd></div>
+</dl>
+</div></section>
+<section class="slide pad" data-tab="مراحل تنفيذ الخدمة"><div class="wrap"><h2 class="h">مراحل تنفيذ الخدمة</h2><ol class="v4">
+<li><h3>دراسة الاحتياج</h3><p>تحديد الموقع والهدف من الدراسة والإطار الزمني المطلوب.</p></li>
+<li><h3>تحديد نطاق العمل</h3><p>اختيار البيانات المناسبة ومنهجية الدراسة وشكل المخرجات.</p></li>
+<li><h3>تقديم العرض</h3><p>إعداد عرض فني ومالي تفصيلي قبل بدء التنفيذ.</p></li>
+<li><h3>تسليم المخرجات</h3><p>تسليم الخرائط والتقارير وملفات البيانات بالصيغ المتفق عليها.</p></li>
+</ol></div></section>
+</div></div>
+</main>
+
+<main id="p-apps" hidden>
+<!-- لإضافة تطبيق: بطاقة في .all، وشريحة لها data-tab وdata-app، فيظهر زره تلقائيًا هنا وأعلى صفحات التطبيقات -->
+<div class="deck" data-deck="apps" data-label="التطبيقات"><div class="track">
+<section class="slide pad" data-tab="كل التطبيقات"><div class="wrap thead"><h1 tabindex="-1">التطبيقات التفاعلية</h1><p>نماذج تفاعلية توضح دور الذكاء الاصطناعي في تحليل المرئيات الفضائية.</p><div class="all">
+<a href="#superres"><span class="split"><img src="sr-b.webp" alt="" loading="lazy"><img class="top" src="sr-a.webp" alt="" loading="lazy"><i class="ln"></i></span><b>تحسين الدقة المكانية</b></a>
+<a href="#changes"><span class="split"><img src="cd-b.webp" alt="" loading="lazy"><img class="top" src="cd-a.webp" alt="" loading="lazy"><i class="ln"></i></span><b>رصد التغيرات العمرانية</b></a>
+<a href="#shore"><span class="split"><img src="sh-b.webp" alt="" loading="lazy"><img class="top" src="sh-a.webp" alt="" loading="lazy"><i class="ln"></i></span><b>مراقبة السواحل</b></a>
+<a href="#landuse"><span class="split"><img src="lu-b.webp" alt="" loading="lazy"><img class="top" src="lu-a.webp" alt="" loading="lazy"><i class="ln"></i></span><b>استخدامات الأراضي</b></a>
+<a href="#classify"><span class="split"><img src="cl-b.webp" alt="" loading="lazy"><img class="top" src="cl-a.webp" alt="" loading="lazy"><i class="ln"></i></span><b>تصنيف الغطاء الأرضي</b></a>
+<a href="#rocks"><span class="split"><img src="rk-b.webp" alt="" loading="lazy"><img class="top" src="rk-a.webp" alt="" loading="lazy"><i class="ln"></i></span><b>الوحدات الصخرية</b></a>
+</div></div></section>
+<section class="slide teach pad" data-tab="تحسين الدقة المكانية" data-app="superres"><div class="wrap">
+<a href="#superres" class="pic split" aria-label="فتح تطبيق تحسين الدقة المكانية"><img src="sr-b.webp" alt="مرئية سنتينل قبل تحسين الدقة وبعده" loading="lazy"><img class="top" src="sr-a.webp" alt="" loading="lazy"><i class="ln"></i></a>
+<div><h2>تحسين الدقة المكانية <bdi style="white-space:nowrap">(Super Resolution)</bdi></h2><p>تحسين مرئية القمر الصناعي سنتينل-2 من 10 أمتار إلى 2.5 متر للبكسل، مع أداة للمقارنة بين المرئية المحسّنة والأصلية.</p><a class="btn" href="#superres">فتح التطبيق</a></div>
+</div></section>
+<section class="slide teach pad" data-tab="رصد التغيرات العمرانية" data-app="changes"><div class="wrap">
+<a href="#changes" class="pic split" aria-label="فتح تطبيق رصد التغيرات العمرانية"><img src="cd-b.webp" alt="منطقة ساحلية في مرئيتين من عامي 2020 و2021" loading="lazy"><img class="top" src="cd-a.webp" alt="" loading="lazy"><i class="ln"></i></a>
+<div><h2>رصد التغيرات العمرانية</h2><p>مقارنة مرئيتين عاليتي الدقة لموقع على الساحل الشمالي في مصر، يفصل بينهما 16 شهرًا، لمتابعة أعمال الإنشاء وتغير خط الشاطئ.</p><a class="btn" href="#changes">فتح التطبيق</a></div>
+</div></section>
+<section class="slide teach pad" data-tab="مراقبة السواحل" data-app="shore"><div class="wrap">
+<a href="#shore" class="pic split" aria-label="فتح تطبيق رصد تغير خط الشاطئ"><img src="sh-b.webp" alt="خط الشاطئ في عامي 2020 و2021 مرسوم على مرئية فضائية" loading="lazy"><img class="top" src="sh-a.webp" alt="" loading="lazy"><i class="ln"></i></a>
+<div><h2>علوم البحار ومراقبة السواحل</h2><p>تحديد خط الشاطئ في مرئيتين من عامي 2020 و2021، وحساب مسافات التراجع والمساحة المتغيرة على امتداد 1.1 كم من الساحل الشمالي في مصر.</p><a class="btn" href="#shore">فتح التطبيق</a></div>
+</div></section>
+<section class="slide teach pad" data-tab="استخدامات الأراضي" data-app="landuse"><div class="wrap">
+<a href="#landuse" class="pic split" aria-label="فتح تطبيق تصنيف استخدامات الأراضي"><img src="lu-b.webp" alt="منطقة زراعية قرب وادي النطرون في مرئية فضائية وفي خريطة مصنفة" loading="lazy"><img class="top" src="lu-a.webp" alt="" loading="lazy"><i class="ln"></i></a>
+<div><h2>تصنيف استخدامات الأراضي</h2><p>خريطة لاستخدامات الأراضي من مرئية عالية الدقة للقمر الصناعي جيلين-1، تحدد المحاصيل والبساتين والأراضي غير المزروعة والمباني، مع حساب مساحة كل فئة.</p><a class="btn" href="#landuse">فتح التطبيق</a></div>
+</div></section>
+<section class="slide teach pad" data-tab="تصنيف الغطاء الأرضي" data-app="classify"><div class="wrap">
+<a href="#classify" class="pic split" aria-label="فتح تطبيق تصنيف الغطاء الأرضي"><img src="cl-b.webp" alt="صورة قمر صناعي نصفها أصلي ونصفها ملوّن حسب نوع الأرض" loading="lazy"><img class="top" src="cl-a.webp" alt="" loading="lazy"><i class="ln"></i></a>
+<div><h2>تصنيف الغطاء الأرضي بالذكاء الاصطناعي</h2><p>تدريب شبكة عصبية داخل المتصفح على التمييز بين المياه والأراضي الزراعية والغابات والمناطق العمرانية، مع حساب مساحة كل فئة.</p><a class="btn" href="#classify">فتح التطبيق</a></div>
+</div></section>
+<section class="slide teach pad" data-tab="الوحدات الصخرية" data-app="rocks"><div class="wrap">
+<a href="#rocks" class="pic split" aria-label="فتح تطبيق التمييز بين الوحدات الصخرية"><img src="rk-b.webp" alt="جبال الصحراء الشرقية في مرئية فضائية وفي خريطة للوحدات الصخرية" loading="lazy"><img class="top" src="rk-a.webp" alt="" loading="lazy"><i class="ln"></i></a>
+<div><h2>التمييز بين الوحدات الصخرية</h2><p>تمييز الأنواع الصخرية المتشابهة ظاهريًا اعتمادًا على بصمتها الطيفية، في منطقة أبو رشيد - سكيت بالصحراء الشرقية.</p><a class="btn" href="#rocks">فتح التطبيق</a></div>
+</div></section>
+</div></div>
+</main>
+
+<main id="p-classify" hidden>
+<section id="lab" class="pad">
+<div class="top">
+<h1 tabindex="-1">تصنيف الغطاء الأرضي بالذكاء الاصطناعي</h1>
+<p>اختر إحدى فئات الغطاء الأرضي، ثم حدد موقعها على المرئية. تُدرَّب الشبكة العصبية على العينات المختارة داخل المتصفح، ثم تصنف المشهد كاملًا.</p>
+</div>
+<div class="work">
+<div>
+<div id="view" tabindex="0" role="application" aria-label="صورة القمر الصناعي. استخدم الأسهم لتحريك المؤشر ومفتاح الإدخال لإضافة عينة">
+<canvas id="img" width="1080" height="740"></canvas>
+<canvas id="map" width="1080" height="740"></canvas>
+<canvas id="pins" width="1080" height="740"></canvas>
+<button id="split" type="button" aria-label="الفاصل بين الصورة والتصنيف"></button>
+</div>
+<p id="hint" role="status">جارٍ تحميل الصورة…</p>
+</div>
+<div class="side">
+<div class="cls" id="cls" role="group" aria-label="نوع الأرض"></div>
+<div class="num">
+<div><b id="conf">–</b><span>متوسط درجة ثقة النموذج</span></div>
+<div><b id="agree">–</b><span>التطابق مع 683 بكسل مرجعيًا</span></div>
+</div>
+<div class="row"><button class="btn" id="full" type="button">عرض المثال الكامل</button><button class="btn b" id="undo" type="button">حذف آخر عينة</button><button class="btn b" id="reset" type="button">إعادة البدء</button></div>
+</div>
+</div>
+<p class="note">مثال توضيحي على مرئية متاحة للعامة، ولا يمثل مشروعًا منفذًا لعميل. يعتمد النموذج على ثلاثة نطاقات طيفية مرئية ونسيج الصورة. ونظرًا لمحدودية العينات المرجعية، لا تعبر نسبة التطابق عن دقة التصنيف في المشروعات الفعلية.</p>
+</section>
+</main>
+
+<main id="p-landuse" hidden>
+<section class="cmp pad">
+<div class="top"><h1 tabindex="-1">تصنيف استخدامات الأراضي</h1>
+<p>حرّك الفاصل للمقارنة بين المرئية الفضائية وخريطة الاستخدامات. ويمكن تكبير المرئية وتحريكها، أو اختيار أحد المواقع أسفلها.</p>
+<ul class="lg"><li><i style="--c:#2e964e"></i>محاصيل حقلية</li><li><i style="--c:#a8d648"></i>بساتين</li><li><i style="--c:#b07a48"></i>أراضٍ زراعية غير مزروعة</li><li><i style="--c:#145c46"></i>أشجار كثيفة</li><li><i style="--c:#de423a"></i>مبانٍ ومنشآت</li><li><i style="--c:#f0ce6e"></i>أراضٍ مكشوفة</li></ul></div>
+<div class="work1" data-cmp="landuse"></div>
+<div class="wrap">
+<h2 class="st">توزيع استخدامات الأراضي</h2>
+<div class="facts use">
+<div style="--c:#f0ce6e"><b>65%</b><span>أراضٍ مكشوفة، وتشمل الرمال والطرق والأفنية والأشجار المتفرقة، نحو 286 فدانًا</span></div>
+<div style="--c:#2e964e"><b>15%</b><span>محاصيل حقلية، نحو 65 فدانًا</span></div>
+<div style="--c:#a8d648"><b>9%</b><span>بساتين مزروعة في صفوف، نحو 41 فدانًا</span></div>
+<div style="--c:#b07a48"><b>8%</b><span>أراضٍ زراعية غير مزروعة وقت التصوير، نحو 34 فدانًا</span></div>
+<div style="--c:#de423a"><b>2%</b><span>مبانٍ ومنشآت، نحو 9 أفدنة</span></div>
+<div style="--c:#145c46"><b>1%</b><span>أشجار كثيفة، نحو 3 أفدنة</span></div>
+</div>
+</div>
+<p class="note">يغطي المشهد نحو 1.4 × 1.3 كم قرب وادي النطرون، غرب دلتا النيل. رُسمت حدود الحقول والبساتين بالتفسير البصري للمرئية، ثم ضُبطت آليًا على حوافها، وحُددت المباني من بيانات مفتوحة (Microsoft وGoogle عبر Overture Maps) مع مراجعتها على المرئية. التوافق نحو 96% بمراجعة بصرية لـ96 نقطة عشوائية أجراها معد الخريطة نفسه، دون زيارة ميدانية. المساحات تقريبية. المصدر: مرئية القمر الصناعي جيلين-1 (Jilin-1)، 2022.</p>
+</section>
+</main>
+
+<!-- لإضافة برنامج: بطاقة article جديدة داخل .prg -->
+<main id="p-programs" class="guide" hidden><section class="pad"><div class="wrap">
+<a class="back" href="#training">العودة إلى التدريب</a>
+<h1 tabindex="-1">دليل البرامج التدريبية</h1>
+<div class="prg">
+<article><small>نظم المعلومات الجغرافية</small><h2>مقدمة نظم المعلومات الجغرافية</h2><p>برنامج يعرّف المتدرب بالبيانات المكانية، ويؤهله لإدارتها وتحليلها وإخراجها في خرائط.</p><dl><div><dt>المستوى</dt><dd>تأسيسي</dd></div><div><dt>المدة</dt><dd>10 أيام</dd></div><div><dt>المتطلب السابق</dt><dd>لا يوجد</dd></div></dl><h3>المحاور</h3><ul><li>مفاهيم نظم المعلومات الجغرافية ومكونات البيانات المكانية</li><li>عرض الطبقات وترميزها والاستعلام عنها</li><li>الجداول والعلاقات وتحرير البيانات</li><li>نظم الإحداثيات ومساقط الخرائط</li><li>تصميم الخرائط وإخراجها</li></ul></article>
+<article><small>الاستشعار من البعد</small><h2>مقدمة الاستشعار من البعد</h2><p>برنامج يقدم المبادئ العلمية للاستشعار من البعد، وأساسيات معالجة المرئيات الفضائية وتفسيرها.</p><dl><div><dt>المستوى</dt><dd>تأسيسي</dd></div><div><dt>المدة</dt><dd>5 أيام</dd></div><div><dt>المتطلب السابق</dt><dd>أساسيات الحاسب، وإلمام بنظم المعلومات الجغرافية</dd></div></dl><h3>المحاور</h3><ul><li>الطيف الكهرومغناطيسي وأنواع المستشعرات</li><li>المعالجة الأولية للمرئيات الفضائية</li><li>تصنيف المرئيات</li><li>رصد التغيرات</li><li>دراسات حالة</li></ul></article>
+<article><small>الاستشعار من البعد</small><h2>المعالجة المتقدمة للمرئيات الفضائية</h2><p>برنامج يتناول الأساليب المتقدمة في تحليل المرئيات، لإنتاج خرائط أكثر تفصيلًا.</p><dl><div><dt>المستوى</dt><dd>متقدم</dd></div><div><dt>المدة</dt><dd>5 أيام</dd></div><div><dt>المتطلب السابق</dt><dd>مقدمة الاستشعار من البعد</dd></div></dl><h3>المحاور</h3><ul><li>تحليل المرئيات فائقة الأطياف</li><li>الأساليب المتقدمة لرصد التغيرات</li><li>تحليل المرئيات القائم على الأهداف</li><li>دراسات حالة</li></ul></article>
+<article><small>الذكاء الاصطناعي</small><h2>تعلم الآلة للاستشعار من البعد</h2><p>برنامج يوضح كيفية بناء نماذج تعلم الآلة وتقييمها، وتطبيقها على المرئيات الفضائية.</p><dl><div><dt>المستوى</dt><dd>متوسط</dd></div><div><dt>المدة</dt><dd>5 أيام</dd></div><div><dt>المتطلب السابق</dt><dd>مقدمة الاستشعار من البعد، وأساسيات الإحصاء</dd></div></dl><h3>المحاور</h3><ul><li>التعلم الموجّه وغير الموجّه</li><li>تصنيف الغطاء الأرضي</li><li>اكتشاف الأهداف في المرئيات</li><li>رصد التغيرات</li><li>تقييم أداء النماذج</li></ul></article>
+<article><small>البرامج التطبيقية</small><h2>رصد تغيرات المباني بالمرئيات عالية الدقة</h2><p>برنامج تطبيقي لرصد المباني الجديدة والمزالة، بمقارنة مرئيات فضائية من تواريخ مختلفة.</p><dl><div><dt>المستوى</dt><dd>تطبيقي</dd></div><div><dt>المدة</dt><dd>5 أيام</dd></div><div><dt>المتطلب السابق</dt><dd>مقدمة الاستشعار من البعد</dd></div></dl><h3>المحاور</h3><ul><li>خصائص المرئيات الفضائية عالية الدقة</li><li>تجهيز المرئيات للمقارنة</li><li>أساليب رصد تغيرات المباني</li><li>تقييم دقة النتائج</li><li>دراسات حالة</li></ul></article>
+<article><small>البرامج التطبيقية</small><h2>علوم البحار والسواحل</h2><p>برنامج تطبيقي لاستخدام المرئيات الفضائية في دراسة البيئة البحرية ومتابعة السواحل.</p><dl><div><dt>المستوى</dt><dd>تطبيقي</dd></div><div><dt>المدة</dt><dd>5 أيام</dd></div><div><dt>المتطلب السابق</dt><dd>مقدمة الاستشعار من البعد، وإلمام بعلوم البحار</dd></div></dl><h3>المحاور</h3><ul><li>لون مياه البحر ودلالاته</li><li>درجة حرارة سطح البحر</li><li>إدارة المناطق الساحلية</li><li>رصد التلوث البحري</li><li>دعم إدارة المصايد</li></ul></article>
+</div>
+<a class="btn" href="#contact" data-srv="التدريب">الاستفسار عن التدريب</a>
+</div></section></main>
+
+<main id="p-superres" hidden>
+<section class="cmp pad">
+<div class="top"><h1 tabindex="-1">تحسين الدقة المكانية <bdi style="white-space:nowrap">(Super Resolution)</bdi></h1>
+<p>مرئية سنتينل-2 قبل التحسين وبعده. حرّك الفاصل للمقارنة، ويمكن تكبير المرئية وتحريكها، أو اختيار أحد المواقع أسفلها.</p></div>
+<div class="work1" data-cmp="superres"></div>
+<p class="note">تغطي المرئية نحو 7.5 × 4 كم في غرب دلتا النيل. حجم البكسل 10 أمتار في المرئية الأصلية و2.5 متر في المحسّنة. نُفذ التحسين بشبكة عصبية توليدية (ESRGAN) من مشروع EVOLAND. التفاصيل الإضافية مستنتجة حسابيًا، ولم تُقارن بمرئية مرجعية عالية الدقة، ولا تعادل مرئية ملتقطة بدقة 2.5 متر. المصدر: بيانات Copernicus Sentinel معدّلة، سنتينل-2، 9 سبتمبر 2016.</p>
+</section>
+</main>
+
+<main id="p-changes" hidden>
+<section class="cmp pad">
+<div class="top"><h1 tabindex="-1">رصد التغيرات العمرانية</h1>
+<p>حرّك الفاصل للمقارنة بين حالة الموقع في يوليو 2020 ونوفمبر 2021. ويمكن تكبير المرئية وتحريكها، أو اختيار أحد المواقع أسفلها.</p></div>
+<div class="work1" data-cmp="changes"></div>
+<p class="note">يغطي المشهد نحو 470 × 1080 مترًا على الساحل الشمالي في مصر. المقارنة بصرية ولا تتضمن تحليلًا آليًا، وقد يتأثر موضع خط الشاطئ بالأمواج ومستوى سطح البحر وقت الالتقاط. المصدر: <span dir="ltr">Pléiades © CNES 2020, Distribution Airbus DS</span>، و<span dir="ltr">Pléiades Neo © Airbus DS 2021</span>.</p>
+</section>
+</main>
+
+<main id="p-shore" hidden>
+<section class="cmp pad">
+<div class="top"><h1 tabindex="-1">رصد تغير خط الشاطئ</h1>
+<p>تحديد خط الشاطئ في مرئيتين من يوليو 2020 ونوفمبر 2021، وقياس المسافة بين الخطين كل 10 أمتار على امتداد 1.1 كم من الساحل الشمالي في مصر.</p></div>
+<div class="work1" data-cmp="shore"></div>
+<div class="wrap">
+<div class="facts">
+<div><b>21.2 م</b><span>متوسط التراجع في القطاع الأوسط، بطول 630 مترًا</span></div>
+<div><b>30.3 م</b><span>أقصى تراجع، على بعد 500 متر من الطرف الشمالي</span></div>
+<div><b>نحو 13,900 م²</b><span>مساحة الشاطئ التي غطتها المياه بين التاريخين</span></div>
+<div><b>± 5 م</b><span>هامش الخطأ التقديري لموضع خط الشاطئ</span></div>
+</div>
+<h2 class="st">التغير على امتداد الشاطئ</h2>
+<p class="sd">المسافة بالمتر بين خطي 2020 و2021، والقيم السالبة تعني تراجع الشاطئ نحو اليابسة. النطاق الرمادي يمثل هامش الخطأ. اضغط على أي عمود لعرض موقعه على المرئية.</p>
+<div class="gr" data-shore-chart></div>
+<table class="sect"><thead><tr><th>القطاع</th><th>الطول</th><th>متوسط التغير</th><th>النتيجة</th></tr></thead><tbody>
+<tr><th>الشمالي</th><td><bdi>310 م</bdi></td><td>أقل من <bdi>1 م</bdi></td><td>مستقر</td></tr>
+<tr><th>الأوسط</th><td><bdi>630 م</bdi></td><td>تراجع <bdi>21.2 م</bdi></td><td>تراجع واضح</td></tr>
+<tr><th>الجنوبي</th><td><bdi>200 م</bdi></td><td>تراجع <bdi>2.7 م</bdi></td><td>ضمن هامش الخطأ</td></tr>
+</tbody></table>
+</div>
+<p class="note">خط الشاطئ هنا هو الحد الداخلي للمياه والزبد لحظة الالتقاط، وقد استُخرج آليًا من نسبة النطاقين الأزرق والأحمر. لم تُصحح النتائج بحسب المد والجزر أو الأمواج، والمرئيتان من موسمين مختلفين، لذلك لا يصح تحويلها إلى معدل نحر سنوي دون سلسلة زمنية أطول وقياسات ميدانية. المصدر: <span dir="ltr">Pléiades © CNES 2020, Distribution Airbus DS</span>، و<span dir="ltr">Pléiades Neo © Airbus DS 2021</span>.</p>
+</section>
+</main>
+
+<main id="p-rocks" hidden>
+<section class="cmp pad">
+<div class="top"><h1 tabindex="-1">التمييز بين الوحدات الصخرية</h1>
+<p>حرّك الفاصل للمقارنة بين المرئية الفضائية وخريطة الوحدات الصخرية. ويمكن تكبير المرئية وتحريكها، أو اختيار أحد المواقع أسفلها. ويظهر اسم الوحدة الصخرية عند تمرير المؤشر فوق المرئية، أو عند لمسها على الهاتف.</p></div>
+<div class="work1" data-cmp="rocks"></div>
+<div class="wrap">
+<h2 class="st">مفتاح الخريطة وتوزيع الوحدات</h2>
+<table class="sect rk"><thead><tr><th scope="col">الوحدة الصخرية</th><th scope="col">النسبة</th><th scope="col">المساحة</th><th scope="col">دقة التمييز</th></tr></thead><tbody><tr><th scope="row"><i style="--c:#de3e30"></i>جرانيت الفلسبار القلوي</th><td>20.8%</td><td>59 كم²</td><td>80%</td></tr><tr><th scope="row"><i style="--c:#3a763e"></i>ميتاجابرو</th><td>18.8%</td><td>53 كم²</td><td>98%</td></tr><tr><th scope="row"><i style="--c:#eae3cd"></i>رواسب الوديان</th><td>17%</td><td>48 كم²</td><td>83%</td></tr><tr><th scope="row"><i style="--c:#289e94"></i>ميتاجابرو أفيوليتي</th><td>16.7%</td><td>47 كم²</td><td>90%</td></tr><tr><th scope="row"><i style="--c:#8e44be"></i>جرانيت مسكوفيتي حامل للجارنت</th><td>8%</td><td>23 كم²</td><td>64%</td></tr><tr><th scope="row"><i style="--c:#f3923c"></i>جرانيت البيوتيت</th><td>5.6%</td><td>16 كم²</td><td>57%</td></tr><tr><th scope="row"><i style="--c:#5c96d6"></i>نيس بساميتي</th><td>4.1%</td><td>12 كم²</td><td>84%</td></tr><tr><th scope="row"><i style="--c:#f8d650"></i>تونالايت - جرانوديوريت متنيس</th><td>3.6%</td><td>10 كم²</td><td>59%</td></tr><tr><th scope="row"><i style="--c:#c41e8c"></i>جرانيت بجماتيتي مسكوفيتي</th><td>3.4%</td><td>10 كم²</td><td>75%</td></tr><tr><th scope="row"><i style="--c:#f296c8"></i>جرانيت مسكوفيتي</th><td>1.9%</td><td>5 كم²</td><td>85%</td></tr></tbody></table>
+</div>
+<p class="note">يغطي المشهد نحو 15.8 × 17.9 كم في منطقة أبو رشيد - سكيت بالصحراء الشرقية. صُنفت المرئية آليًا إلى عشر وحدات صخرية بنموذج تعلم آلي دُرّب على عينات محددة للوحدات. الدقة نحو 80%، بالتحقق المتقاطع على عينات لم تُستخدم في التدريب، دون تحقق حقلي من الخريطة. أقل الوحدات دقة: جرانيت البيوتيت، وتونالايت - جرانوديوريت متنيس، وجرانيت مسكوفيتي حامل للجارنت. والنتيجة أقل تأكيدًا في الشمال الشرقي لقلة العينات الصخرية فيه. تُعرض المرئية بالنطاقات 12 و8 و4. المصدر: بيانات Copernicus Sentinel معدّلة، سنتينل-2.</p>
+</section>
+</main>
+
+<main id="p-contact" hidden>
+<section class="ph pad" style="background-image:url(s5.webp)"><div class="wrap"><h1 tabindex="-1">تواصل معنا</h1><p>ترحب الشركة باستفسارات الجهات والأفراد وطلبات الخدمات والتدريب.</p></div></section>
+<section class="pad sec con"><div class="wrap">
+<div><dl class="ct">
+<div><dt>الهاتف</dt><dd dir="ltr"><a href="tel:+20226251200">+20 2 26251200</a><br><a href="tel:+20226251299">+20 2 26251299</a></dd></div>
+<div><dt>الفاكس</dt><dd dir="ltr">+20 2 26225800<br>+20 2 26225832</dd></div>
+<div><dt>البريد الإلكتروني</dt><dd dir="ltr"><a href="mailto:ts.narss@gmail.com">ts.narss@gmail.com</a></dd></div>
+<div><dt>العنوان</dt><dd>23 شارع جوزيف تيتو، النزهة الجديدة، خلف مطار القاهرة الدولي، القاهرة</dd></div>
+<div><dt>صندوق البريد</dt><dd>1564 ألف مسكن، القاهرة</dd></div>
+</dl></div>
+<form id="ask">
+<h2>طلب خدمة</h2>
+<p>استكمل البيانات المتاحة، ثم انسخ نص الطلب وأرسله إلى البريد الإلكتروني للشركة. ويُكتفى بوصف عام للمواقع ذات الطبيعة الحساسة.</p>
+<label for="q-who">الاسم والجهة<input id="q-who" type="text" autocomplete="organization"></label>
+<label for="q-srv">الخدمة<select id="q-srv"><option>استفسار عام</option><option>الاستشعار من البعد ونظم المعلومات الجغرافية</option><option>الدراسات الاستشارية والمشروعات القومية</option><option>صناعة المعلومات والحلول الرقمية</option><option>التدريب وبناء القدرات ونقل التكنولوجيا</option><option>التدريب</option></select></label>
+<label for="q-where">الموقع والمساحة التقريبية<input id="q-where" type="text"></label>
+<label for="q-when">الموعد المطلوب<input id="q-when" type="text"></label>
+<label for="q-need" class="w">تفاصيل الطلب<textarea id="q-need" rows="4"></textarea></label>
+<div class="w row"><button class="btn" type="submit">نسخ نص الطلب</button><span id="q-ok" role="status"></span></div>
+<pre id="q-out" class="w" tabindex="0" hidden></pre>
+</form>
+</div></section>
+</main>
+
+<footer class="pad"><p>الشركة المصرية لخدمات تقنيات الاستشعار من البعد وعلوم الفضاء، ش.م.م<br><span class="own">إحدى شركات الهيئة القومية للاستشعار من البعد وعلوم الفضاء، وزارة التعليم العالي والبحث العلمي</span><span dir="ltr">The Egyptian Company for Remote Sensing and Space Sciences Technologies Services (ECRSS)</span></p></footer>
+<script src="vendor/three.min.js"></script>
+<script src="model.js?v=20261231"></script>
+<script src="shore.js?v=20261231"></script>
+<script src="compare.js?v=20261231"></script>
+<script src="slides.js?v=20261231"></script>
+<script src="split.js?v=20261231"></script>
+<script>
+{
+const $ = (i) => document.getElementById(i), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const bitmap = async (u) => createImageBitmap(await (await fetch(u)).blob());
+
+// ---------- الكرة الأرضية: دورة كاملة كل دقيقتين ----------
+const TURN = 120000; let paint = null, vis = true, drawn = false;
+async function globe() {
+  if (!window.THREE) throw 0;
+  const cv = $('globe'), rd = new THREE.WebGLRenderer({ canvas: cv, antialias: true }), sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(38, 1, .01, 50);
+  const dir = (lon, lat) => { const a = lon * Math.PI / 180, b = lat * Math.PI / 180; return new THREE.Vector3(Math.cos(b) * Math.cos(a), Math.sin(b), -Math.cos(b) * Math.sin(a)); };
+  const tex = async (u) => { const b = await bitmap(u), c = document.createElement('canvas'); c.width = b.width; c.height = b.height; c.getContext('2d').drawImage(b, 0, 0); const t = new THREE.CanvasTexture(c); t.anisotropy = rd.capabilities.getMaxAnisotropy(); return t; };
+  const [day, night] = await Promise.all([tex('earth-day.jpg'), tex('earth-night.jpg')]);
+  const uni = { day: { value: day }, night: { value: night }, sun: { value: dir(-14, 8) } };
+  const vs = 'varying vec2 u;varying vec3 n,w;void main(){u=uv;n=normalize(position);w=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}';
+  sc.add(new THREE.Mesh(new THREE.SphereGeometry(1, 128, 96), new THREE.ShaderMaterial({ uniforms: uni, vertexShader: vs, fragmentShader: 'uniform sampler2D day,night;uniform vec3 sun;varying vec2 u;varying vec3 n,w;void main(){float d=dot(n,sun),k=smoothstep(-.12,.28,d);vec3 a=texture2D(day,u).rgb,b=texture2D(night,u).rgb;float f=pow(1.-max(dot(normalize(cameraPosition-w),n),0.),3.);vec3 c=a*(.12+1.6*max(d,0.))*k+(a*.05+b*vec3(1.5,1.35,1.1))*(1.-k)+vec3(.25,.6,.85)*f*(.18+.6*k);gl_FragColor=vec4(c,1.);}' })));
+  sc.add(new THREE.Mesh(new THREE.SphereGeometry(1.045, 96, 64), new THREE.ShaderMaterial({ uniforms: uni, vertexShader: vs, side: THREE.BackSide, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fragmentShader: 'uniform vec3 sun;varying vec3 n,w;void main(){float f=pow(clamp(dot(normalize(w-cameraPosition),n)*3.2,0.,1.),2.2);gl_FragColor=vec4(vec3(.3,.68,.95)*f*(.25+.75*smoothstep(-.4,.4,dot(n,sun))),1.);}' })));
+  const P = new Float32Array(2700); let s = 11; const r = () => (s = s * 16807 % 2147483647) / 2147483647;
+  for (let i = 0; i < 900; i++) { const z = r() * 2 - 1, a = r() * 6.283, q = Math.sqrt(1 - z * z); P.set([20 * q * Math.cos(a), 20 * z, 20 * q * Math.sin(a)], i * 3); }
+  const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(P, 3)); const stars = new THREE.Points(sg, new THREE.PointsMaterial({ color: 0xcfe3ea, size: .035 })); sc.add(stars);
+  let W = 0, H = 0;
+  paint = (t) => {
+    const w = cv.clientWidth, h = cv.clientHeight, wide = w > 800; if (!w || !h) return;
+    if (w !== W || h !== H) { W = w; H = h; rd.setPixelRatio(Math.min(devicePixelRatio, 2)); rd.setSize(w, h, false); cam.aspect = w / h; }
+    // تبدأ الدورة من مصر. تدور الكاميرا والشمس والنجوم معًا، فتبقى الأرض مضاءة طوال الدورة
+    const lon = 31 - t / TURN * 360;
+    uni.sun.value.copy(dir(lon - 45, 8)); stars.rotation.y = lon * Math.PI / 180;
+    cam.position.copy(dir(lon, 22)).multiplyScalar(wide ? 2.75 : 4.1); cam.lookAt(0, 0, 0);
+    cam.setViewOffset(w, h, wide ? w * .2 : 0, h * (wide ? .04 : .16), w, h); cam.updateProjectionMatrix(); rd.render(sc, cam);
+  };
+}
+let from = 0;
+function frame(t) {
+  if (paint && vis && (!still || !drawn)) { from ||= t; paint(still ? 0 : t - from); drawn = true; }
+  requestAnimationFrame(frame);
+}
+new IntersectionObserver((e) => { vis = e.at(-1).isIntersecting; }).observe($('stage'));
+addEventListener('resize', () => { drawn = false; });
+globe().catch(() => { $('stage').classList.add('flat'); });
+requestAnimationFrame(frame);
+
+// ---------- المختبر ----------
+const W = 1080, H = 740, KM = .0009;
+const CL = [['مياه', '#38b6ff'], ['زراعة', '#ffd23f'], ['غابات', '#17c37b'], ['عمران', '#ff4f79']];
+const RGB = CL.map(([, c]) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)));
+const START = [[0, 600, 330], [1, 900, 400], [1, 270, 62]];
+const MORE = [[2, 300, 440], [2, 455, 370], [3, 150, 520], [3, 1010, 722], [0, 45, 630], [0, 150, 48], [0, 325, 700], [1, 340, 145], [1, 185, 105], [1, 740, 540], [1, 120, 370], [1, 425, 235], [2, 620, 60], [2, 535, 708], [2, 240, 690], [0, 960, 510], [3, 195, 605], [1, 960, 180]];
+let X, ref = [], S = START.slice(), pick = 3, net, left = 0, act = [], idx = [], lab = [], cur = null, cut = .5;
+const cls = new Uint8Array(W * H), conf = new Float32Array(W * H), mc = $('map').getContext('2d'), pc = $('pins').getContext('2d'), out = mc.createImageData(W, H);
+
+$('cls').innerHTML = CL.map(([n, c], i) => `<button type="button" id="c${i}" style="--c:${c}" aria-pressed="${i === pick}"><i></i>${n}<span id="k${i}"></span><u id="u${i}"></u></button>`).join('');
+CL.forEach((_, i) => { $('c' + i).onclick = () => { pick = i; CL.forEach((_, j) => $('c' + j).setAttribute('aria-pressed', j === i)); say(); }; });
+
+function say() {
+  const has = (c) => S.some((s) => s[0] === c), miss = CL.findIndex((_, c) => !has(c)), n = CL[pick][0];
+  $('hint').textContent = left > 0 ? 'جارٍ تدريب النموذج…' : !S.length ? `اختر إحدى الفئات ثم حدد موقعها على المرئية` : !has(pick) ? `لم يُدرَّب النموذج على فئة «${n}» بعد. حدد موقعًا لها على المرئية` : miss >= 0 ? `اكتمل التدريب على العينة. أضف الآن عينة لفئة «${CL[miss][0]}»` : 'أضف عينات في مواضع الخطأ لتحسين التصنيف';
+}
+function pins() {
+  pc.clearRect(0, 0, W, H);
+  S.forEach(([c, x, y]) => { pc.beginPath(); pc.arc(x, y, 9, 0, 7); pc.fillStyle = CL[c][1]; pc.fill(); pc.lineWidth = 3; pc.strokeStyle = '#fff'; pc.stroke(); });
+  if (cur) { pc.strokeStyle = '#fff'; pc.lineWidth = 2; pc.strokeRect(cur[0] - 14, cur[1] - 14, 28, 28); }
+}
+function draw(done) {
+  const n = [0, 0, 0, 0], d = out.data; let q = 0;
+  for (let i = 0, o = 0; i < W * H; i++, o += 4) { const c = cls[i], p = conf[i], k = RGB[c]; n[c]++; q += p; d[o] = k[0]; d[o + 1] = k[1]; d[o + 2] = k[2]; d[o + 3] = 40 + 125 * p; }
+  mc.putImageData(out, 0, 0);
+  n.forEach((v, c) => { $('k' + c).textContent = act[c] ? Math.round(v * KM) + ' كم²' : 'بلا عينات'; $('u' + c).style.width = (act[c] ? v / (W * H) * 100 : 0) + '%'; });
+  $('conf').textContent = Math.round(q / (W * H) * 100) + '٪';
+  let ok = 0, all = 0; ref.forEach((g) => g.i.forEach((i) => { all++; if (cls[i] === g.c) ok++; }));
+  $('agree').textContent = all ? Math.floor(ok / all * 100) + '٪' : '–';
+}
+function learn() {
+  idx = []; lab = []; S.forEach(([c, x, y]) => Model.patch(x, y, W, H).forEach((i) => { idx.push(i); lab.push(c); }));
+  act = CL.map((_, c) => lab.includes(c)); pins(); $('undo').disabled = !S.length; $('full').disabled = S.length >= START.length + MORE.length;
+  if (!S.length) { left = 0; mc.clearRect(0, 0, W, H); CL.forEach((_, c) => { $('k' + c).textContent = 'بلا عينات'; $('u' + c).style.width = 0; }); $('conf').textContent = $('agree').textContent = '–'; say(); return; }
+  net = Model.create(); const run = left > 0; left = 240; say(); if (!run) requestAnimationFrame(step);
+}
+function step() {
+  if (left <= 0) return;
+  const n = still ? left : left > 200 ? 8 : 20; Model.train(net, X, idx, lab, act, n); left -= n;
+  Model.predict(net, X, W, H, act, cls, conf, left > 0 ? 3 : 1); draw(); if (left > 0) requestAnimationFrame(step); else say();
+}
+function add(x, y) { if (!X) return; S.push([pick, Math.round(clamp(x, 3, W - 4)), Math.round(clamp(y, 3, H - 4))]); learn(); }
+function wipe(v) { cut = clamp(v, 0, 1); $('split').style.left = clamp(cut, .02, .98) * 100 + '%'; $('map').style.clipPath = `inset(0 0 0 ${cut * 100}%)`; }
+
+const at = (e) => { const r = $('view').getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
+$('view').addEventListener('click', (e) => { if (e.target === $('split')) return; const [x, y] = at(e); cur = null; add(x * W, y * H); });
+$('view').addEventListener('keydown', (e) => {
+  const m = { ArrowLeft: [-20, 0], ArrowRight: [20, 0], ArrowUp: [0, -20], ArrowDown: [0, 20] }[e.key];
+  if (e.target === $('split')) { if (m && m[0]) { wipe(cut + m[0] / 400); e.preventDefault(); } return; }
+  if (m) { cur = cur || [W / 2, H / 2]; cur = [clamp(cur[0] + m[0], 0, W), clamp(cur[1] + m[1], 0, H)]; pins(); e.preventDefault(); } else if (e.key === 'Enter' && cur) add(...cur);
+});
+let drag = false; const sp = $('split');
+sp.addEventListener('pointerdown', (e) => { drag = true; sp.setPointerCapture(e.pointerId); });
+sp.addEventListener('pointermove', (e) => { if (drag) wipe(at(e)[0]); });
+for (const n of ['pointerup', 'pointercancel']) sp.addEventListener(n, () => { drag = false; });
+$('undo').onclick = () => { S.pop(); learn(); };
+$('reset').onclick = () => { S = []; learn(); };
+$('full').onclick = () => { S = START.concat(MORE); learn(); };
+
+async function openLab() {
+  try {
+    const [b, r] = await Promise.all([bitmap('lab.webp'), fetch('ref.json').then((v) => v.json())]), g = $('img').getContext('2d', { willReadFrequently: true });
+    ref = r; g.drawImage(b, 0, 0); wipe(.34); await new Promise((r) => setTimeout(r, 30));
+    X = Model.features(g.getImageData(0, 0, W, H).data, W, H); learn();
+  } catch (e) { $('hint').textContent = 'تعذر تحميل الصورة. أعد تحميل الصفحة.'; }
+}
+
+// ---------- التنقل بين الصفحات ----------
+const NAMES = { home: 'الرئيسية', about: 'نبذة عن الشركة', services: 'الخدمات', apps: 'التطبيقات التفاعلية', classify: 'تصنيف الغطاء الأرضي', landuse: 'تصنيف استخدامات الأراضي', superres: 'تحسين الدقة المكانية', changes: 'رصد التغيرات العمرانية', rocks: 'التمييز بين الوحدات الصخرية', shore: 'رصد تغير خط الشاطئ', programs: 'دليل البرامج التدريبية', contact: 'تواصل معنا' };
+// أزرار التطبيقات أعلى كل تطبيق، تُبنى من شرائح صفحة التطبيقات
+const appSlides = [...document.querySelectorAll('[data-app]')];
+appSlides.forEach((c) => {
+  const nav = document.createElement('nav'); nav.className = 'dbar pad abar'; nav.setAttribute('aria-label', 'التطبيقات');
+  nav.innerHTML = '<div class="dtabs"><a href="#apps">كل التطبيقات</a>' + appSlides.map((x) => `<a href="#${x.dataset.app}"${x === c ? ' aria-current="page"' : ''}>${x.dataset.tab}</a>`).join('') + '</div>';
+  const m = $('p-' + c.dataset.app); m.classList.add('app'); m.prepend(nav);
+});
+// طبقات شريحة نظم المعلومات الجغرافية
+document.querySelectorAll('[data-ly]').forEach((b) => b.addEventListener('click', () => { const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on); $('ly-' + b.dataset.ly).classList.toggle('off', !on); }));
+let labOpen = false;
+function go(first) {
+  const h = location.hash.slice(1), r = h === 'training' ? 'services' : NAMES[h] ? h : 'home';
+  for (const k in NAMES) $('p-' + k).hidden = k !== r;
+  document.querySelectorAll('header nav a').forEach((a) => { const on = a.hash === '#' + ($('p-' + r).classList.contains('app') ? 'apps' : r === 'programs' ? 'services' : r); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.title = r === 'home' ? 'ECRSS' : NAMES[r] + ' | ECRSS';
+  if (r === 'classify' && !labOpen) { labOpen = true; openLab(); }
+  const cur = $('p-' + r).querySelector('.abar [aria-current]'); if (cur) { const t = cur.parentElement; t.scrollLeft += cur.getBoundingClientRect().left + cur.offsetWidth / 2 - t.getBoundingClientRect().left - t.clientWidth / 2; }
+  Compare.open(r);
+  if (first !== true) { scrollTo(0, 0); const t = $('p-' + r).querySelector('h1[tabindex]'); if (t) t.focus({ preventScroll: true }); }
+  Slides.open(r, h === 'training' ? 2 : 0);
+  if (h === 'training') $('trn').querySelector('h2').focus({ preventScroll: true });
+  bar();
+}
+const bar = () => document.querySelector('header').classList.toggle('on', scrollY > 40);
+addEventListener('scroll', bar, { passive: true }); addEventListener('hashchange', go); go(true);
+document.querySelectorAll('[data-srv]').forEach((a) => a.addEventListener('click', () => { $('q-srv').value = a.dataset.srv; }));
+
+$('ask').addEventListener('submit', async (e) => {
+  e.preventDefault(); const v = (i) => $(i).value.trim() || 'لم يُحدد';
+  const t = `طلب خدمة من ECRSS\nالاسم والجهة: ${v('q-who')}\nالخدمة: ${v('q-srv')}\nالموقع والمساحة: ${v('q-where')}\nالموعد: ${v('q-when')}\nالتفاصيل: ${v('q-need')}`;
+  $('q-out').textContent = t; $('q-out').hidden = false;
+  try { if (navigator.clipboard) await navigator.clipboard.writeText(t); else { const r = document.createRange(), s = getSelection(); r.selectNodeContents($('q-out')); s.removeAllRanges(); s.addRange(r); if (!document.execCommand('copy')) throw 0; s.removeAllRanges(); } $('q-ok').textContent = 'تم نسخ النص، ويمكن لصقه في رسالة إلى ts.narss@gmail.com'; } catch (x) { $('q-ok').textContent = 'حدد النص التالي وانسخه، ثم أرسله إلى ts.narss@gmail.com'; }
+});
+
+}
+</script>
+
+</body>
+</html>
